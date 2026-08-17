@@ -1,4 +1,4 @@
-# vibe-web-template
+fuzzy-engine 
 
 A general-purpose Next.js web application template with database initialization and AI-friendly foundations.
 
