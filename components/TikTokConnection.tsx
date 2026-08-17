@@ -20,7 +20,7 @@ export function TikTokConnection() {
   const [status, setStatus] = useState<Status | null>(null)
   const [clientKey, setClientKey] = useState('')
   const [clientSecret, setClientSecret] = useState('')
-  const [handle, setHandle] = useState('')
+  const [handle, setHandle] = useState('lmkhizeni2')
   const [saving, setSaving] = useState(false)
   const [savingMsg, setSavingMsg] = useState('')
 
@@ -145,6 +145,17 @@ export function TikTokConnection() {
           </span>
         </div>
       )}
+
+      {/* Quick access to the linked TikTok profile */}
+      <a
+        href={`https://www.tiktok.com/@${handle.trim().replace(/^@/, '')}`}
+        target="_blank"
+        rel="noreferrer"
+        className="mb-4 flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+      >
+        <ExternalLink className="h-4 w-4 text-yellow-400" />
+        {t.tiktokConnect}: @{handle.trim().replace(/^@/, '')}
+      </a>
 
       {/* Credentials form */}
       <div className="space-y-2.5">

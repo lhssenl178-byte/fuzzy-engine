@@ -21,6 +21,9 @@ import { MediaTranslator } from '@/components/MediaTranslator'
 import { ContactMe } from '@/components/ContactMe'
 import { FutureArsenal } from '@/components/FutureArsenal'
 import { Support } from '@/components/Support'
+import { LiveTV } from '@/components/LiveTV'
+import { ReportPolice } from '@/components/ReportPolice'
+import { TikTokConnection } from '@/components/TikTokConnection'
 
 const AUTH_KEY = 'mission-auth'
 
@@ -155,6 +158,15 @@ export default function CommandCenterPage() {
                 </div>
               </div>
             </section>
+
+            {/* Report Police */}
+            <ReportPolice />
+
+            {/* Live TV */}
+            <LiveTV />
+
+            {/* TikTok Connection */}
+            <TikTokConnection />
 
             {/* Viral Studio */}
             <ViralStudio />

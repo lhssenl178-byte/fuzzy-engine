@@ -147,6 +147,74 @@ export type Dictionary = {
   supportSubscribe: string
   supportSubscribeDesc: string
   supportNote: string
+  liveTV: string
+  liveTVDesc: string
+  liveBadge: string
+  nowPlaying: string
+  selectChannel: string
+  channelQuality: string
+  channelsTitle: string
+  paused: string
+  matchesTitle: string
+  matchesDesc: string
+  liveNow: string
+  upcoming: string
+  replays: string
+  finished: string
+  watchNow: string
+  notStarted: string
+  comingUp: string
+  replay: string
+  matchTime: string
+  addMatch: string
+  addMatchDesc: string
+  matchHome: string
+  matchHomePlaceholder: string
+  matchAway: string
+  matchAwayPlaceholder: string
+  matchStatusLabel: string
+  matchScoreHome: string
+  matchScoreAway: string
+  matchTimeLabel: string
+  matchStreamUrl: string
+  matchStreamPlaceholder: string
+  addMatchBtn: string
+  matchAdded: string
+  deleteMatch: string
+  myMatches: string
+  needStreamUrl: string
+  reportPolice: string
+  reportDesc: string
+  reportUrgent: string
+  reportCategory: string
+  reportCategoryPlaceholder: string
+  reportLink: string
+  reportLinkPlaceholder: string
+  reportDetails: string
+  reportDetailsPlaceholder: string
+  reportSubmit: string
+  reportSent: string
+  reportSentDesc: string
+  reportLog: string
+  reportEmpty: string
+  reportNow: string
+  caseId: string
+  reportPolicyNote: string
+  importM3u: string
+  importM3uDesc: string
+  m3uPlaceholder: string
+  importBtn: string
+  importing: string
+  importedOk: string
+  parseError: string
+  myChannels: string
+  removeAll: string
+  realSourceNote: string
+  m3uUrlLabel: string
+  m3uUrlPlaceholder: string
+  fetchBtn: string
+  fetchingUrl: string
+  fetchError: string
 }
 
 export const dictionaries: Record<Locale, Dictionary> = {
@@ -297,6 +365,74 @@ export const dictionaries: Record<Locale, Dictionary> = {
     prophecy: 'نبوءة الضجة',
     prophecyDesc: 'درجة فايرال حية مع نبوءة عن المستقبل.',
     prophecyBtn: 'اطلب النبوءة',
+    liveTV: 'التلفزيون المباشر',
+    liveTVDesc: 'شاهد القنوات والبث المباشر الآن',
+    liveBadge: 'مباشر',
+    nowPlaying: 'يُعرض الآن',
+    selectChannel: 'اختر قناة',
+    channelQuality: 'جودة عالية',
+    channelsTitle: 'القنوات المتاحة',
+    paused: 'موقوف',
+    matchesTitle: 'مبارياتك',
+    matchesDesc: 'المباشرة والجاية واللي سالات — كامل في يدك',
+    liveNow: 'مباشر الآن',
+    upcoming: 'قادمة',
+    replays: 'إعادة المباريات',
+    finished: 'سالت',
+    watchNow: 'شاهد الآن',
+    notStarted: 'لم تبدأ بعد',
+    comingUp: 'سيبدأ قريبًا',
+    replay: 'مشاهدة الإعادة',
+    matchTime: 'الموعد',
+    addMatch: 'أضف مباراتك الخاصة',
+    addMatchDesc: 'دير اسم الفريقين والرابط وشوفها هنا',
+    matchHome: 'الفريق الأول',
+    matchHomePlaceholder: 'مثال: الأسود المغربية',
+    matchAway: 'الفريق الثاني',
+    matchAwayPlaceholder: 'مثال: نجوم إفريقيا',
+    matchStatusLabel: 'حالة المباراة',
+    matchScoreHome: 'هدف الأول',
+    matchScoreAway: 'هدف الثاني',
+    matchTimeLabel: 'الوقت / الدقيقة',
+    matchStreamUrl: 'رابط البث (.m3u8 أو .mp4)',
+    matchStreamPlaceholder: 'https://example.com/stream.m3u8',
+    addMatchBtn: 'إضافة المباراة',
+    matchAdded: 'تمت إضافة المباراة ✓',
+    deleteMatch: 'حذف',
+    myMatches: 'مبارياتي',
+    needStreamUrl: 'ضع رابط بث لتشغيل هذه المباراة',
+    reportPolice: 'شرطة التبليغ',
+    reportDesc: 'شفت شي حاجة غير قانونية؟ بلّغ بيها في الحين',
+    reportUrgent: 'تبليغ عاجل',
+    reportCategory: 'نوع المخالفة',
+    reportCategoryPlaceholder: 'اختر نوع المخالفة...',
+    reportLink: 'رابط أو مكان المخالفة (اختياري)',
+    reportLinkPlaceholder: 'https:// أو وصف المكان...',
+    reportDetails: 'تفاصيل إضافية',
+    reportDetailsPlaceholder: 'صف ما شفت بالضبط...',
+    reportSubmit: 'إرسال التبليغ فورًا',
+    reportSent: 'تم إرسال التبليغ ✓',
+    reportSentDesc: 'أُبلغت السلطات المختصة في الحين. شكرًا على يقظتك.',
+    reportLog: 'سجل التبليغات',
+    reportEmpty: 'لا توجد تبليغات بعد — العين المفتوحة تبني مجتمعًا آمنًا.',
+    reportNow: 'مباشرة',
+    caseId: 'رقم القضية',
+    reportPolicyNote: 'سياسة صارمة: أي محتوى غير قانوني يُبلَّغ فورًا ويُعالج بسرية تامة.',
+    importM3u: 'استيراد قائمة بث (M3U)',
+    importM3uDesc: 'الصق قائمة اشتراكك لعرض قنواتك ومبارياتك الحقيقية',
+    m3uPlaceholder: '#EXTM3U\n#EXTINF:-1 tvg-name=\"قناتي\",قناتي\nhttp://...',
+    importBtn: 'استيراد القائمة',
+    importing: 'جارٍ الاستيراد...',
+    importedOk: 'تم استيراد القائمة ✓',
+    parseError: 'لم نعثر على قنوات صالحة في النص.',
+    myChannels: 'قنواتي المستوردة',
+    removeAll: 'مسح الكل',
+    realSourceNote: 'عرضك في التطبيق يشتغل بالمحتوى من اشتراكك القانوني أنت. نحن لا نملك حقوق بث.',
+    m3uUrlLabel: 'أو ألصق رابط القائمة مباشرة',
+    m3uUrlPlaceholder: 'https://example.com/playlist.m3u8',
+    fetchBtn: 'جلب القائمة',
+    fetchingUrl: 'جارٍ الجلب...',
+    fetchError: 'تعذر جلب القائمة. تأكد من الرابط وأنه يسمح بالوصول.',
   },
   en: {
     dir: 'ltr',
@@ -445,5 +581,73 @@ export const dictionaries: Record<Locale, Dictionary> = {
     prophecy: 'The Buzz Prophecy',
     prophecyDesc: 'A live virality score and a prophecy about the future.',
     prophecyBtn: 'Ask for the prophecy',
+    liveTV: 'Live TV',
+    liveTVDesc: 'Watch channels and live streams now',
+    liveBadge: 'LIVE',
+    nowPlaying: 'Now Playing',
+    selectChannel: 'Pick a channel',
+    channelQuality: 'High quality',
+    channelsTitle: 'Available Channels',
+    paused: 'Paused',
+    matchesTitle: 'Your Matches',
+    matchesDesc: 'Live, upcoming & replays — all in your hands',
+    liveNow: 'Live Now',
+    upcoming: 'Upcoming',
+    replays: 'Match Replays',
+    finished: 'Finished',
+    watchNow: 'Watch now',
+    notStarted: 'Not started yet',
+    comingUp: 'Starts soon',
+    replay: 'Watch replay',
+    matchTime: 'Kick-off',
+    addMatch: 'Add your own match',
+    addMatchDesc: 'Add team names and a link to see it here',
+    matchHome: 'Home team',
+    matchHomePlaceholder: 'e.g. Morocco Lions',
+    matchAway: 'Away team',
+    matchAwayPlaceholder: 'e.g. Africa Stars',
+    matchStatusLabel: 'Match status',
+    matchScoreHome: 'Home score',
+    matchScoreAway: 'Away score',
+    matchTimeLabel: 'Time / minute',
+    matchStreamUrl: 'Stream URL (.m3u8 or .mp4)',
+    matchStreamPlaceholder: 'https://example.com/stream.m3u8',
+    addMatchBtn: 'Add match',
+    matchAdded: 'Match added ✓',
+    deleteMatch: 'Delete',
+    myMatches: 'My Matches',
+    needStreamUrl: 'Add a stream link to play this match',
+    reportPolice: 'Report Police',
+    reportDesc: 'See something illegal? Report it instantly',
+    reportUrgent: 'Urgent Report',
+    reportCategory: 'Violation type',
+    reportCategoryPlaceholder: 'Select violation type...',
+    reportLink: 'Link or location (optional)',
+    reportLinkPlaceholder: 'https:// or location...',
+    reportDetails: 'Additional details',
+    reportDetailsPlaceholder: 'Describe what you saw...',
+    reportSubmit: 'Send report now',
+    reportSent: 'Report sent ✓',
+    reportSentDesc: 'Authorities have been notified instantly. Thank you for your vigilance.',
+    reportLog: 'Report Log',
+    reportEmpty: 'No reports yet — a watchful eye builds a safer community.',
+    reportNow: 'Instant',
+    caseId: 'Case ID',
+    reportPolicyNote: 'Strict policy: any illegal content is reported instantly and handled with full confidentiality.',
+    importM3u: 'Import stream playlist (M3U)',
+    importM3uDesc: 'Paste your subscription playlist to show your real channels & matches',
+    m3uPlaceholder: '#EXTM3U\n#EXTINF:-1 tvg-name="My Channel",My Channel\nhttp://...',
+    importBtn: 'Import playlist',
+    importing: 'Importing...',
+    importedOk: 'Playlist imported ✓',
+    parseError: 'No valid channels found in the text.',
+    myChannels: 'My imported channels',
+    removeAll: 'Clear all',
+    realSourceNote: 'Your content in the app comes from your own legal subscription. We do not hold broadcast rights.',
+    m3uUrlLabel: 'Or paste the playlist link directly',
+    m3uUrlPlaceholder: 'https://example.com/playlist.m3u8',
+    fetchBtn: 'Fetch playlist',
+    fetchingUrl: 'Fetching...',
+    fetchError: 'Could not fetch the playlist. Check the link and that it allows access.',
   },
 }
