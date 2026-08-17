@@ -1,0 +1,1 @@
+ALTER TABLE "tiktok_connections" ADD COLUMN "handle" text;

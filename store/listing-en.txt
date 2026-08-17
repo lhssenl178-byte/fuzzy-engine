@@ -1,0 +1,29 @@
+==========================================================
+Play Store listing — English
+App name: Mission 2026 — Dokki
+==========================================================
+
+Short description (max 80 chars):
+Your smart command center — a personal assistant and virality toolkit
+
+Full description:
+
+Welcome to Mission 2026 — the smart command center unlike any other.
+
+This isn't just an app; it's a full command deck in your pocket. Whether
+you're a content creator, an entrepreneur, or someone who loves innovation,
+this app brings the strongest tools together in one place:
+
+• Dokki: your personal smart assistant that talks with you and learns from you.
+• Viral Studio: turn any idea into a complete launch plan (hook, captions, hashtags).
+• Movies & Series Translator: translate dialogue and subtitles instantly.
+• Future Arsenal: 5 exclusive tools — daily tips, a second brain that remembers
+  everything, an AI CEO, the Eye of the Future, and the Buzz Prophecy.
+• Firewall: watch your security with live scans and blocked threats.
+• Support the project: contribute, buy, or subscribe to keep it alive.
+
+A beautiful dark Arabic-first interface that's fast and simple.
+
+Download now and enter your command center.
+
+Note: some advanced features require an internet connection.

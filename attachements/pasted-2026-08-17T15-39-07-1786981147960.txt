@@ -1,0 +1,44 @@
+Do you mean a project/plan called “Mission 2026”? I’m not sure what you want — here are common interpretations and quick next-step options. Tell me which one (or describe yours) and I’ll build a full plan.
+
+Possible meanings
+- A company/product launch campaign to finish by the end of 2026
+- A fundraising / investor-raise plan for 2026 goals
+- A personal career / learning mission for 2026
+- A software roadmap and sprint plan labeled “Mission 2026”
+- An event or publicity campaign in 2026
+- Something else (briefly describe)
+
+If you want a starting template, pick one of these and I’ll expand. To help immediately, here’s a concise example for a product launch mission (you can reuse structure for other goals):
+
+Example — Mission 2026 (Product Launch)
+- Mission statement: Launch Product X and reach 50k active users and $500k ARR by 31 Dec 2026.
+- Time horizon: now → 2026-12-31
+- Key results (KPIs):
+  - 50,000 MAU
+  - $500k ARR
+  - 4.2 NPS / 70% activation rate
+- Major pillars:
+  1. Product: v1.0 feature set, analytics, onboarding
+  2. Growth: paid acquisition + organic content + partnerships
+  3. Ops: monitoring, support, compliance
+  4. Finance: runway, pricing, unit economics
+- 90-day plan (high level):
+  - Weeks 0–4: finalize MVP scope, hire/assign core roles, set metrics/dashboard
+  - Weeks 5–12: build core features, user onboarding flow, integrate analytics; run closed beta (100–500 users)
+  - Weeks 13–18: iterate from beta feedback, scale infra, prepare marketing assets and launch website
+  - Weeks 19–24: soft launch, initial paid campaigns, measure CAC/LTV; adjust
+- Risks & mitigations:
+  - Slow adoption → expand beta influencers, adjust onboarding
+  - Performance issues → autoscaling + stress tests early
+  - Budget shortfall → prioritize revenue-driving features, delay nonessential work
+- Immediate asks I need from you to proceed:
+  - Which mission type above (or short description)?
+  - Team size & roles available
+  - Deadline flexibility and budget constraints
+  - Top 3 priorities for 2026
+
+What I did and what’s next
+- I interpreted “Mission 2026” and proposed likely meanings and a sample product-launch plan.
+- Next: you pick which meaning fits (or give details) and I’ll produce a tailored roadmap, milestones, OKRs, timelines, and a task breakdown (or write investor deck copy / sprint backlog / personal learning schedule) as you need.
+
+Which one should I expand into a full plan?
